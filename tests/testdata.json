@@ -1,0 +1,18 @@
+{
+"username": "madhukoushikt@gmail.com",
+"password": "koushik@123",
+"name": "Madhukoushik",
+"intrest": ["java", "test", "playwright","AWT"],
+"gender": "male",
+"address": {
+
+"area":"HSR Layout",
+"city":"Bangalore",
+"state":"Karnataka"
+
+
+
+
+}
+
+}
